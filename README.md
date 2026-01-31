@@ -1,4 +1,4 @@
-# CRM Sales Performance Analytics - Project Documentation
+<img width="1308" height="731" alt="image" src="https://github.com/user-attachments/assets/3a2de0e0-a704-4192-b379-b134c1cc249d" /># CRM Sales Performance Analytics - Project Documentation
 
 ## 1. Project Overview
 The CRM Sales Performance Analytics project is a comprehensive Power BI solution designed to provide sales leadership with a structured, data-driven approach to evaluating team efficiency, manager performance, and product profitability. By transforming raw CRM data into actionable insights, the suite enables real-time monitoring of sales health, identifies performance bottlenecks, and provides granular visibility into the deal pipeline.
@@ -23,12 +23,17 @@ The report is built on a Star Schema to ensure high performance and accurate fil
     * `date_table`: A continuous calendar table supporting all time-intelligence calculations.
 * **Supporting Table:** `Manager Filter Tbl` – A disconnected table used specifically for the Manager Performance Summary to enable dynamic highlighting without cross-filtering visual axes.
 
+<img width="1098" height="722" alt="image" src="https://github.com/user-attachments/assets/5247df5f-40fc-4a72-8f3e-4eb2193fec67" />
+
+
 ---
 
 ## 3. Page 1: Home (Sales Summary Dashboard)
 
 ### Objective
 The Home Dashboard serves as the executive nerve center, providing an immediate snapshot of organizational performance and identifying high-level trends through period-over-period comparisons.
+
+<img width="1306" height="729" alt="image" src="https://github.com/user-attachments/assets/95c3a9c2-5488-422e-befc-409757e41523" />
 
 ### Visual Components
 1. **Multi-Card Visual (Core KPIs):** Displays five primary metrics: Total Sales, Average Sales, Avg. Lead Time (Wk), New Opportunities, and Conversion Rate. Each metric includes LQ comparison and QoQ percentage variance.
@@ -68,10 +73,12 @@ The Home Dashboard serves as the executive nerve center, providing an immediate 
 
 ---
 
-## 4. Page 2: Teams (Pipeline Hygiene Dashboard)
+## 4. Page 2: Teams (Teams Summary Dashboard)
 
 ### Objective
 Focused on operational efficiency, this dashboard identifies bottlenecks in the active pipeline and analyzes sales concentration across sectors and industries.
+
+<img width="1303" height="734" alt="image" src="https://github.com/user-attachments/assets/0b3e0402-2529-4f90-8dd6-9c1f9c0cad59" />
 
 ### Visual Components
 1. **Sales Area (Bar Chart):** Displays revenue concentration by Sector with drill-down capabilities to Product and Account.
@@ -94,10 +101,12 @@ Focused on operational efficiency, this dashboard identifies bottlenecks in the 
 
 ---
 
-## 5. Page 3: Managers (Performance Summary Dashboard)
+## 5. Page 3: Managers (Managers Summary Dashboard)
 
 ### Objective
 Provides competitive benchmarking by comparing a selected manager's performance against the rest of the management team.
+
+<img width="1308" height="731" alt="image" src="https://github.com/user-attachments/assets/e43f3391-5a0a-4915-8844-7978d1e99dd7" />
 
 ### Visual Components
 1. **6 Bar Charts:** Displays Total Sales, Deals Won, Conversion Rate, Avg. Lead Time (Wk), Open Deals, and Avg. Sales by Manager.
@@ -124,7 +133,9 @@ Provides competitive benchmarking by comparing a selected manager's performance 
 
 ---
 
-## 6. Page 4: Products (Inventory & Profitability Dashboard)
+## 6. Page 4: Products (Product Summary Dashboard)
+
+<img width="1303" height="733" alt="image" src="https://github.com/user-attachments/assets/835e3094-798b-4a47-a96e-0eb4ffbef076" />
 
 ### Objective
 Evaluates product-level demand and inventory risk by comparing costs against sales velocity.
@@ -140,7 +151,9 @@ Evaluates product-level demand and inventory risk by comparing costs against sal
 
 ---
 
-## 7. Page 5: Opportunities (Pipeline Detail Dashboard)
+## 7. Page 5: Opportunities (Opportunities Summary Dashboard)
+
+<img width="1306" height="730" alt="image" src="https://github.com/user-attachments/assets/6c7f12c4-ff0b-43c6-be1e-4f52b77706c5" />
 
 ### Objective
 The "Ground Truth" view, providing a complete audit trail of the currently open pipeline.
